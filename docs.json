@@ -37,6 +37,10 @@
       {
         "group": "How it works",
         "pages": ["architecture", "routing", "ground", "language", "traffic"]
+      },
+      {
+        "group": "API clients",
+        "pages": ["opencode"]
       }
     ]
   },

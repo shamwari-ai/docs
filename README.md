@@ -14,7 +14,7 @@
 ## What it is
 
 This repo is the Mintlify source for [docs.shamwari.ai](https://docs.shamwari.ai).
-Eight MDX pages, `docs.json`, one stylesheet, three images. There is no
+Nine MDX pages, `docs.json`, one stylesheet, three images. There is no
 application here and no build step to run in CI beyond Mintlify's own
 validator.
 
@@ -39,6 +39,7 @@ is the bug.
 | `ground.mdx`       | Retrieval, citation and effective dates                                     |
 | `language.mdx`     | How Shamwari is described, and the phrasings that are not allowed           |
 | `traffic.mdx`      | Six concurrent requests, and the three different places they stop           |
+| `opencode.mdx`     | OpenAI-compatible Chat Completions, OpenCode config, and what is not live   |
 
 ## Commands
 
