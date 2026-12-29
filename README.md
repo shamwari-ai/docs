@@ -39,7 +39,7 @@ is the bug.
 | `ground.mdx`       | Retrieval, citation and effective dates                                     |
 | `language.mdx`     | How Shamwari is described, and the phrasings that are not allowed           |
 | `traffic.mdx`      | Six concurrent requests, and the three different places they stop           |
-| `opencode.mdx`     | OpenAI-compatible Chat Completions, OpenCode config, and what is not live   |
+| `opencode.mdx`     | For developers: where to build (the Nyuchi API), and what is not there yet  |
 
 ## Commands
 
