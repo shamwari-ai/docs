@@ -39,7 +39,7 @@
         "pages": ["architecture", "routing", "ground", "language", "traffic"]
       },
       {
-        "group": "API clients",
+        "group": "Developers",
         "pages": ["opencode"]
       }
     ]
