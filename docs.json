@@ -40,7 +40,7 @@
       },
       {
         "group": "Developers",
-        "pages": ["opencode"]
+        "pages": ["opencode", "plugins"]
       }
     ]
   },
