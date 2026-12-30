@@ -18,10 +18,11 @@ Nine MDX pages, `docs.json`, one stylesheet, three images. There is no
 application here and no build step to run in CI beyond Mintlify's own
 validator.
 
-The pages were migrated out of `docs-site/` in the
-[`shamwari`](https://github.com/shamwari-ai/shamwari) monorepo, which was an
-Astro site serving the same content. `docs-site/` still exists there as a
-stale mirror; this repo is the one that is deployed, and the one to edit.
+The canonical documentation source is returning to `docs-site/` in the
+[main repository](https://github.com/shamwari-ai/shamwari), under
+[docs consolidation #40](https://github.com/shamwari-ai/docs/issues/40).
+Keep this legacy source aligned until the route, deployment and redirect
+checks are complete; do not assume this PR changes hosting or DNS.
 
 The audience is someone deciding whether to trust Shamwari, not someone about
 to contribute to it — the monorepo's `README.md` and `CLAUDE.md` serve that
@@ -31,7 +32,7 @@ is the bug.
 
 | Page               | What it covers                                                              |
 | ------------------ | --------------------------------------------------------------------------- |
-| `index.mdx`        | Overview — an AI companion that refuses to send your data away              |
+| `index.mdx`        | Overview — Africa and emerging markets                                      |
 | `rules.mdx`        | The two rules that must not be broken, and where each is enforced           |
 | `scopes.mdx`       | `personal`, `community`, `platform` — three data scopes, not three tiers    |
 | `architecture.mdx` | The edge Worker and the Core service, and why the split falls where it does |
